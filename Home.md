@@ -7,5 +7,6 @@ LZ experience using UTI
 
 Digikey has ICs that might also work e.g. https://www.digikey.com/en/products/detail/analog-devices-inc/AD7151BRMZ/1766856  
 
+TI chip w/ settable offset for cable capacitance https://www.ti.com/lit/ds/symlink/fdc1004.pdf?ts=1623919836249  
 
 GOLD Basics of Capacitive sensing application report: https://www.ti.com/lit/an/snoa927/snoa927.pdf
