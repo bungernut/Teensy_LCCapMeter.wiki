@@ -6,3 +6,6 @@ LZ experience using UTI
 * https://smartec-sensors.com/cms/pages/products/uti-interface.php  
 
 Digikey has ICs that might also work e.g. https://www.digikey.com/en/products/detail/analog-devices-inc/AD7151BRMZ/1766856  
+
+
+GOLD Basics of Capacitive sensing application report: https://www.ti.com/lit/an/snoa927/snoa927.pdf
